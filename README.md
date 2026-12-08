@@ -7,6 +7,9 @@ home: fast native rendering, a conversation-first layout, calls, Status,
 stickers, media, search, backups, and multiple account profiles - without a
 browser engine or an Electron runtime.
 
+> **Source code:** The application source is not public yet. It will be
+> published soon.
+
 [![Latest release](https://img.shields.io/github/v/release/Qeasio-Studio/Qeasio-Chat?style=flat-square&label=latest)](https://github.com/Qeasio-Studio/Qeasio-Chat/releases/latest)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey?style=flat-square)](#requirements)
 [![Built with Rust + Iced](https://img.shields.io/badge/built%20with-Rust%20%2B%20Iced-black?style=flat-square)](https://github.com/iced-rs/iced)
@@ -33,7 +36,11 @@ browser engine or an Electron runtime.
 Recorded on the same Windows machine, with the same workload: WhatsApp running
 in its web runtime next to Qeasio Chat.
 
-**[Watch the comparison video (3:33)](https://github.com/Qeasio-Studio/Qeasio-Chat/releases/download/v1.1.13/Qeasio-Chat-Comparison.mp4)**
+| WhatsApp | Qeasio Chat |
+| --- | --- |
+| ![WhatsApp memory usage](assets/whatsapp-memory.gif) | ![Qeasio Chat memory usage](assets/qeasio-memory.gif) |
+
+**[Watch the full comparison video (3:33)](https://github.com/Qeasio-Studio/Qeasio-Chat/releases/download/v1.1.13/Qeasio-Chat-Comparison.mp4)**
 
 | | Qeasio Chat | WhatsApp in a web runtime |
 | --- | --- | --- |
@@ -106,8 +113,8 @@ page.
 ## About
 
 Qeasio Chat is made by [Qeasio Studio](https://github.com/Qeasio-Studio). The
-application source is private; this repository is the public download and
-release-notes channel. Qeasio Chat is MIT licensed.
+application source is not public yet and will be published soon; this repository
+is the public download and release-notes channel. Qeasio Chat is MIT licensed.
 
 ## Disclaimer
 
